@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the arXiv paper."
+title: "Critical Checkpoints for Evaluating Defence Models Against Adversarial Attack and Robustness"
+authors:
+  - family-names: "Tekwani"
+    given-names: "Kanak"
+  - family-names: "Parmar"
+    given-names: "Manojkumar"
+doi: "10.48550/arXiv.2202.09039"
+date-released: "2022-02-18"
+url: "https://arxiv.org/abs/2202.09039"
+repository-code: "https://github.com/kanaktekwani/adversarial-defense-checkpoints-paper"
+keywords:
+  - adversarial machine learning
+  - robustness
+  - defence models
+  - artificial intelligence
+  - machine learning security
